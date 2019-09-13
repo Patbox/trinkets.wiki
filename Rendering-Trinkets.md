@@ -1,5 +1,5 @@
 ## Rendering Trinkets
-In order to have trinkets render, all you need to do is override the `render` method in `ITrinket` and draw your model. The following example will render an ender pearl over the center of the player's face while the trinket is worn
+In order to have trinkets render, all you need to do is override the `render` method in `ITrinket` and draw your model. The following example will render an ender pearl over the center of the player's face while the trinket is worn.
 ```java
 @Override
 public void render(PlayerEntityModel<AbstractClientPlayerEntity> model, AbstractClientPlayerEntity player, float headYaw, float headPitch){
@@ -10,7 +10,7 @@ public void render(PlayerEntityModel<AbstractClientPlayerEntity> model, Abstract
 	itemRenderer.renderItem(stack, ModelTransformation.Type.FIXED);
 }
 ```
-`ITrinket` provides developers 6 functions to translate your rendering context to a point on a player's body part
+`ITrinket` provides developers 6 functions to translate your rendering context to a point on a player's body part.
 
 | Function | Position|
 | --- | --- |
