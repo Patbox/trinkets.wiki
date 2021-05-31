@@ -12,7 +12,7 @@ While a majority of basic interactions with Trinkets, such as adding and configu
 `forEach` can loop over all slots and stacks for an entity.
 
 ### Trinkets Predicates
-Slots can specify validator and quick move predicates for logic, and while Trinkets provides a small amount of basic predicates, more can be added code side using `TrinketsApi.registerQuickMovePredicate` and `TrinketsApi.registerValidatorPredicate`.
+Slots can specify validator, quick move, and tooltip predicates for logic, and while Trinkets provides a small amount of basic predicates, more can be added code side using `TrinketsApi.registerTrinketPredicate`.
 
 ### Slot Entity Attribute Modifiers
 Trinkets provides a system for modifiers that adjust the amount of available slots for certain slot types. These can add and remove the amount of slots that exist of certain types, to as low as `0`. A helper to conveniently construct these is located at `SlotAttributes.addSlotModifier`.
