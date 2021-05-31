@@ -48,7 +48,7 @@ Slots require a bit of data, but the first step is the json file, which are load
 | --- | --- |
 | `trinkets:all` | Always returns `true` |
 | `trinkets:none` | Always returns `false` |
-| `trinkets:tag` | Returns `true` for items in the slot's tag, otherwise passes |
+| `trinkets:tag` | Returns `true` for items in the slot's tag, otherwise passes. Will also match the `trinkets:any` item tag, for items that can go into any slot |
 | `trinkets:relevant` | Returns `true` for items that are "relevant" to the slot, providing EAMs |
 
 New slots will also require lang entries, which can be provided using the translation key format `trinkets.slot.[group].[slot]`.
