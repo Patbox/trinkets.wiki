@@ -1,7 +1,7 @@
 While a majority of basic interactions with Trinkets, such as adding and configuring slots, will be done with data, there are a bevy of features Trinkets provides in code.
 
 ### Trinket Components
-`TrinketsApi.getTrinketComponent(LivingEntity)` returns an optional `TrinketComponent` if present for the entity type. Trinket components contain a lot of the data Trinkets is aware of, such as inventories which can be accessed manually (though this is discouraged), access to modifiers, and some helper methods for using Trinkets.
+`TrinketsApi.getAttachment(LivingEntity)` returns an `TrinketAttachment` if present for the entity type. Trinket attachment contain a lot of the data Trinkets is aware of, such as inventories which can be accessed manually (though this is discouraged), access to modifiers, and some helper methods for using Trinkets.
 
 `isEquiped` can be called with either an item or a predicate and will return whether a trinket of that type is equipped.
 
